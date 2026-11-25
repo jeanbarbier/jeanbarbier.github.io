@@ -471,7 +471,7 @@ main .trieste p { max-width: none; }
 .quotes .note-title { font-family: var(--serif); margin: 0 0 0.25rem; padding: 0; border: 0; }
 
 /* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--rule); padding-block: 2.25rem 3rem; font-size: var(--step--1); color: var(--muted); }
+.site-footer { padding-block: 2.25rem 3rem; font-size: var(--step--1); color: var(--muted); }
 .site-footer .wrap { max-width: var(--wide); }
 .footer-grid { display: block; }
 .funding { display: flex; align-items: center; gap: 1.5rem; }

@@ -256,7 +256,8 @@ it after every push. When adding an option, add it to the script; if the script 
 
 ## Footer and funding
 - EU/ERC logo (252px wide) with the funding statement beside it, vertically centred.
-  The statement is the EU-mandated wording: do not edit it.
+  The statement is the EU-mandated wording: do not edit it. No rule above the footer
+  (Jean removed the thin grey line, Nov 2026).
 
 ## Privacy and embeds
 - No cookies. Visit statistics with GoatCounter (jeanbarbier.goatcounter.com), on the
