@@ -150,7 +150,7 @@ BBP transition, Specialization in deep networks, Denoising–factorization trans
 | of which on the home page (selected) | 6 |
 | Highlight articles | 4 |
 | Events | 16 |
-| Teaching items | 3 |
+| Teaching items | 4 |
 | Albums in the music list | 10 |
 | Postdocs / PhD students / former members | 3 / 5 / 14 |
 | Header curves (from papers + invented) | 4 + 11 |

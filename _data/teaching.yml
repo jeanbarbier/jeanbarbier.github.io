@@ -1,5 +1,10 @@
 # Teaching material. Each item: a title (not a link) and one line per document (`parts`), which
 # starts with the document's kind, linked to the file, followed by its context.
+- title: "Shallow neural networks of extensive width"
+  parts:
+    - kind: Lecture notes
+      context: "on the Bayes-optimal generalization error of a two-layer network trained on a number of examples comparable to its number of weights, derived from scratch with replicas and random matrices."
+      file: /docs/two_channel_lecture.pdf
 - title: "High-dimensional inference and statistical mechanics"
   parts:
     - kind: Lecture notes
