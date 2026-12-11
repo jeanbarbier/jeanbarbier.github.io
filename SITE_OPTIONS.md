@@ -110,7 +110,7 @@ Top bar: **Group, Research, Teaching, Events, Misc** (the name links home), tagl
 - **Teaching**: one item per subject, without sections; under each title, one line per document, starting with its kind as the link ("Lecture notes", "Slides", ...).
 - **Events**: Upcoming, Past.
   An event moves from Upcoming to Past by itself once its end date has passed.
-- **Misc**: The physics behind the site's animations, Worth reading, Outside science, Submit your phase transition.
+- **Misc**: The physics behind the site's animations, Worth reading, Outside science.
 
 Pages on the physics of the animations (linked from Misc):
 
@@ -139,7 +139,6 @@ BBP transition, Specialization in deep networks, Denoising–factorization trans
 - The email address is never written in the page: the "Mail" link assembles and copies it.
 - YouTube (privacy-enhanced youtube-nocookie) and SoundCloud players load only when clicked; starting one stops the other.
 - "Play Entropie" (Misc) opens a compact SoundCloud player (one mix at a time) for the 17 mixes of `_data/entropie.yml`, in that order (first `entropie-10-rsb-ficustabasco-1`, last `rsb-mental-set-nebula-festival`), with "Previous mix", "Next mix" and "Random mix" buttons and a counter. After the last mix it goes back to the first and stops.
-- "Submit your phase transition" (Misc) is a single text box sent through Web3Forms; anonymous unless the visitor writes a name or email in it.
 
 ## Content
 

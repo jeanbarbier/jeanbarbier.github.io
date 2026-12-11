@@ -397,8 +397,6 @@ w('- "Play Entropie" (Misc) opens a compact SoundCloud player (one mix at a time
   '`_data/entropie.yml`, in that order (first %s, last %s), with "Previous mix", "Next mix" and '
   '"Random mix" buttons and a counter. After the last mix it goes back to the first and stops.'
   % (len(sc_mixes), sc_name(sc_mixes[0]), sc_name(sc_mixes[-1])))
-w('- "Submit your phase transition" (Misc) is a single text box sent through Web3Forms; anonymous '
-  'unless the visitor writes a name or email in it.')
 w('')
 w('## Content')
 w('')

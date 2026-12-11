@@ -66,18 +66,3 @@ Here is some music I’ve been listening to.
 
 <div class="player" id="player"></div>
 <script src="{{ '/assets/js/music-player.js' | relative_url }}" defer></script>
-
-## Submit your phase transition
-
-Seen a phase transition in the wild or dreamed one up? Describe it to add it to the site&nbsp;:)
-
-<form class="transition-form" id="submit" action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
-  <input type="hidden" name="subject" value="New phase transition from jeanbarbier.github.io">
-  <input type="hidden" name="from_name" value="jeanbarbier.github.io">
-  <input type="hidden" name="redirect" value="{{ '/misc/?sent=1#submit' | absolute_url }}">
-  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <textarea id="tf-message" name="message" aria-label="Your transition" rows="3" maxlength="3000" required placeholder="What changes, what drives it, and is it continuous or first order? Optional: leave your mail and name if you want to receive an answer."></textarea>
-  <button type="submit" class="form-button">Send</button>
-  <p class="tf-status" role="status" aria-live="polite"></p>
-</form>

@@ -433,31 +433,13 @@ figcaption { color: var(--muted); font-size: var(--step--1); }
 .play-button svg { width: 0.75rem; height: 0.75rem; color: var(--accent); }
 .play-button[hidden] { display: none; }
 button.play-button { font: inherit; font-size: 0.95rem; background: none; cursor: pointer; }
-button.play-button[disabled] { opacity: 0.6; cursor: default; color: var(--text); border-color: var(--rule); }   /* like .form-button[disabled] */
+button.play-button[disabled] { opacity: 0.6; cursor: default; color: var(--text); border-color: var(--rule); }
 /* Pages on the physics of the background animations (/misc/gray-scott/ ...): run-it button, display equations */
 .bg-run-row { margin: 0.25rem 0 1.5rem; }
 .bg-run svg { width: 1rem; height: 1rem; }
 .bg-run[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
 .prose sub, .prose sup { line-height: 0; }   /* indices and exponents do not push lines apart */
 .prose .eq { text-align: center; font-family: var(--serif); font-size: 1.08rem; line-height: 1.8; margin: 1.1rem 0; }
-/* Misc: submit your phase transition */
-.transition-form { max-width: var(--measure); display: grid; gap: 0.5rem; margin-top: 1.25rem; }
-.transition-form textarea {
-  width: 100%; font: inherit; font-size: 0.97rem; color: var(--text); background: var(--bg);
-  border: 1px solid var(--rule); border-radius: 6px; padding: 0.55rem 0.7rem; margin-top: 0.25rem;
-}
-.transition-form textarea { resize: vertical; min-height: 5rem; max-height: 24rem; line-height: 1.5; }   /* grows with the text (site.js) */
-.transition-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-.form-button {   /* same size and shape as the other pill buttons (.play-button, Run it in the background) */
-  font: inherit; font-size: 0.95rem; cursor: pointer; color: var(--text); background: transparent;
-  border: 1px solid var(--rule); border-radius: 999px; padding: 0.3rem 0.9rem;
-}
-.transition-form .form-button { justify-self: start; }   /* under the box, at its left */
-.form-button:hover { color: var(--accent); border-color: var(--accent); }
-.form-button[disabled] { opacity: 0.6; cursor: default; }
-main .tf-status { margin: 0; font-size: var(--step--1); color: var(--muted); }
-main .tf-status:empty { display: none; }
-.transition-form .hp { display: none; }
 main h2 { margin-top: 2.75rem; }
 main section h2, main .block h2, main .theme h2 { margin-top: 0; }
 .wide-img { border-radius: 6px; margin: 1.75rem 0; }

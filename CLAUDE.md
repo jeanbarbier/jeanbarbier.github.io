@@ -40,8 +40,8 @@ it after every push. When adding an option, add it to the script; if the script 
 - Misc: intro "The rest: what I read, what I listen to, and other random things I like
   to share.", then in order: The physics behind the site's animations (`#animations`), Worth
   reading, Outside science (hobbies, Entropie Collectif player, then the sentence "Here is some
-  music I’ve been listening to." and the music list, part of the same section), Submit your
-  phase transition.
+  music I’ve been listening to." and the music list, part of the same section). The "Submit
+  your phase transition" form (Web3Forms) was removed in Dec 2026 at Jean's request.
 - Physics pages (`physics/*.md`, layout `physics`): /misc/gray-scott/, /misc/ising/,
   /misc/spin-glass/, one per background animation, linked from the first Misc section (a
   `notes compact grouped` list). Each has a crumb back to Misc, the title, a grey `description`,
@@ -252,7 +252,7 @@ it after every push. When adding an option, add it to the script; if the script 
   line is "More: [title](url), ICTP news by <author>."
 
 ## Buttons
-- Pill-shaped buttons (Play Entropie, Previous/Next/Random mix, Run it in the background, Send) share one size and
+- Pill-shaped buttons (Play Entropie, Previous/Next/Random mix, Run it in the background) share one size and
   shape: 0.95rem text, 1px border, padding 0.3rem 0.9rem.
 
 ## Footer and funding
@@ -277,8 +277,3 @@ it after every push. When adding an option, add it to the script; if the script 
   own link (no JavaScript) is the first mix.
 - Music list (`_data/albums.yml`): newest first; new entries go at the bottom, one month
   further back.
-- Misc ends with "Submit your phase transition": a form sent through Web3Forms (access key
-  `web3forms_key` in `_config.yml`, public by design). A single 3-line text box that grows
-  with the text (no Name or Email fields: its placeholder ends "Optional: leave your mail and
-  name if you want to receive an answer."), then Send below it at the left. No note under
-  the form (Jean removed the line naming Web3Forms, Oct 2026).
