@@ -29,13 +29,14 @@ it after every push. When adding an option, add it to the script; if the script 
   change, check the whole site for consistency.
 
 ## Identity and content
-- The group is the "Barbier group". ERC CHORAL (grant 101039794) is presented as a grant,
-  not as the group's name; more grants are expected.
+- The group is the "Barbier group". Its ERC grants, CHORAL (Starting Grant, 101039794) and
+  PHAISE (Consolidator Grant, 101317071, Dec 2026), are presented as grants, not as the
+  group's name.
 - Navigation: Group, Research, Teaching, Events, Misc. The name in the header links home: like the item
   titles, text colour at rest, blue and underlined on hover, with the tooltip "Back to the home
   page"; on the home page itself it is plain (`aria-current="page"`, no hover).
-- Home: bio without supervisors' names, ICTP/UNESCO mission sentence, text-only CHORAL
-  panel linking to CORDIS, News, Selected papers, Trieste, then Quotes I like. No GitHub link.
+- Home: bio without supervisors' names, ICTP/UNESCO mission sentence, the sentence on the
+  group's funding (CHORAL linking to CORDIS, PHAISE to the ICTP news until it has a CORDIS page), News, Selected papers, Trieste, then Quotes I like. No GitHub link.
 - Misc: intro "The rest: what I read, what I listen to, and other random things I like
   to share.", then in order: The physics behind the site's animations (`#animations`), Worth
   reading, Outside science (hobbies, Entropie Collectif player, then the sentence "Here is some
@@ -256,7 +257,9 @@ it after every push. When adding an option, add it to the script; if the script 
 
 ## Footer and funding
 - EU/ERC logo (252px wide) with the funding statement beside it, vertically centred.
-  The statement is the EU-mandated wording: do not edit it. No rule above the footer
+  The statement is the EU-mandated wording: do not edit it. It names every grant of `erc:` in
+  `_config.yml` ("ERC, CHORAL, 101039794; ERC, PHAISE, 101317071"; each grant kept on one line
+  with non-breaking spaces). No rule above the footer
   (Jean removed the thin grey line, Nov 2026).
 
 ## Privacy and embeds

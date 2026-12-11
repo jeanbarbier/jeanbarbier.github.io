@@ -10,14 +10,14 @@ lang: en
 author:
   name: Jean Barbier
 
-# Funding acknowledgement shown in the footer. Fill in the ERC grant agreement
-# number (it appears on the grant agreement / ERC portal).
 # Access key for the Misc page form (Web3Forms; public by design, it only sends to Jean).
 web3forms_key: "5a50d335-3bf0-4d10-839c-993e2751ba04"
 
+# ERC grants named in the funding statement of the footer, in this order. The grant
+# agreement number appears on the grant agreement / ERC portal.
 erc:
-  acronym: CHORAL
-  grant_number: "101039794"
+  - { acronym: CHORAL, grant_number: "101039794" }
+  - { acronym: PHAISE, grant_number: "101317071" }
 
 nav:
   - { title: Group, url: /group/ }

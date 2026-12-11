@@ -2,7 +2,7 @@
   <div class="wrap footer-grid">
     <div class="funding">
       <img src="{{ '/assets/img/erc-eu.png' | relative_url }}" alt="European Union emblem and European Research Council logo" width="252" height="106" loading="lazy">
-      <p>Funded by the European Union (ERC, {{ site.erc.acronym }}{% if site.erc.grant_number != "" %}, {{ site.erc.grant_number }}{% endif %}). Views and opinions expressed are those of the authors only and do not necessarily reflect those of the European Union or the European Research Council. Neither the European Union nor the granting authority can be held responsible for them.</p>
+      <p>Funded by the European Union ({% for g in site.erc %}ERC,&nbsp;{{ g.acronym }}{% if g.grant_number != "" %},&nbsp;{{ g.grant_number }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}). Views and opinions expressed are those of the authors only and do not necessarily reflect those of the European Union or the European Research Council. Neither the European Union nor the granting authority can be held responsible for them.</p>
     </div>
   </div>
 </footer>
