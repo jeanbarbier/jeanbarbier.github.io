@@ -145,7 +145,7 @@ BBP transition, Specialization in deep networks, Denoising–factorization trans
 
 | What | Number |
 |---|---|
-| News items | 6 |
+| News items | 7 |
 | Publications | 30 |
 | of which on the home page (selected) | 6 |
 | Highlight articles | 4 |
