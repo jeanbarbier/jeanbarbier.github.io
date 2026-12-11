@@ -1,6 +1,11 @@
 # Music of the month, newest first. "note" is optional (one short sentence).
 # Leave "title" empty to link the artist name itself; "extra" adds more links on the same line.
 # New entries are added at the bottom, one month further back each time.
+- month: 2026-12
+  artist: Sicion and KUSS
+  title: The Journey
+  url: https://www.youtube.com/playlist?list=PL-CpjF9UnwbnDPSGB2zwQ7sgpNIc07e0P
+  note: ""
 - month: 2026-11
   artist: CVNSUMED
   title: atöm.04
