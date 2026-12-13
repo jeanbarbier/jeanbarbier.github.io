@@ -14,8 +14,8 @@ author:
 # ERC grants named in the funding statement of the footer, in this order. The grant
 # agreement number appears on the grant agreement / ERC portal.
 erc:
-  - { acronym: CHORAL, grant_number: "101039794" }
-  - { acronym: PHAISE, grant_number: "101317071" }
+  - { type: StG, acronym: CHORAL, grant_number: "101039794" }
+  - { type: CoG, acronym: PHAISE, grant_number: "101317071" }
 
 nav:
   - { title: Group, url: /group/ }

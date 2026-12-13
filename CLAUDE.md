@@ -257,9 +257,9 @@ it after every push. When adding an option, add it to the script; if the script 
 
 ## Footer and funding
 - EU/ERC logo (252px wide) with the funding statement beside it, vertically centred.
-  The statement is the EU-mandated wording: do not edit it. It names every grant of `erc:` in
-  `_config.yml` ("ERC, CHORAL, 101039794; ERC, PHAISE, 101317071"; each grant kept on one line
-  with non-breaking spaces). No rule above the footer
+  The statement follows the EU-mandated wording: do not edit it without Jean. It names every grant
+  of `erc:` in `_config.yml` with its type ("ERC StG CHORAL, 101039794; ERC CoG PHAISE,
+  101317071", Jean's wording, Dec 2026; each grant kept on one line with non-breaking spaces). No rule above the footer
   (Jean removed the thin grey line, Nov 2026).
 
 ## Privacy and embeds
