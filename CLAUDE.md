@@ -80,6 +80,8 @@ it after every push. When adding an option, add it to the script; if the script 
   Accent deep blue (#2b4796, #93aeef in dark mode). Light or dark follows the visitor's system setting
   (applied before first paint in `_includes/head.html`, and followed live if the system switches)
   until they choose with the light/dark button, which remembers the choice.
+- Links (running text, link rows, Cite and Mail buttons) are blue with no underline at rest; hover turns them
+  darker and underlines them (Jean's choice, Dec 2026, knowing colour is then the only cue at rest).
 - One text width (`--measure`, 42rem) for all text. `--wide` (52rem) only for images,
   the gallery and the home intro.
 - Home intro: portrait floated top-left, text wrapping around it; centred above on phones.
